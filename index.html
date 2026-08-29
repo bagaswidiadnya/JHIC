@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="assets/logo/logo40px.png" type="image/png">
+  <title>Beranda - SMAN 1 Singaraja</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="komponen/navbar/navbar.css">
+</head>
+<body data-page="beranda">
+<nav class="navbar">
+  <a class="navbar__brand" href="index.html">
+    <span class="navbar__logo">
+      <img src="assets/logo/logo100px.svg" alt="Logo Smansa">
+    </span>
+    <span class="navbar__brand-text">
+      <span class="line-1">SMA NEGERI 1</span>
+      <span class="line-2">SINGARAJA</span>
+    </span>
+  </a>
+  <ul class="navbar__links">
+    <li><a href="index.html">Beranda</a></li>
+    <li class="dropdown">
+      <a href="#" class="dropbtn">Tentang Kami</a>
+      <ul class="dropdown-content">
+        <li><a href="pages/tentang-kami/profil-sekolah.html">Profil Sekolah</a></li>
+        <li><a href="pages/tentang-kami/komponen.html">Komponen Sekolah</a></li>
+        <li><a href="pages/tentang-kami/fasilitas.html">Fasilitas</a></li>
+      </ul>
+    </li>
+    <li class="dropdown">
+      <a href="#" class="dropbtn">Program</a>
+      <ul class="dropdown-content">
+        <li><a href="pages/program/akademik.html">Akademik</a></li>
+        <li><a href="pages/program/ekstrakurikuler.html">Ekstrakurikuler</a></li>
+        <li><a href="pages/program/scs.html">SCS</a></li>
+        <li><a href="pages/program/layanan.html">Layanan</a></li>
+      </ul>
+    </li>
+    <li class="dropdown">
+      <a href="#" class="dropbtn">Informasi</a>
+      <ul class="dropdown-content">
+        <li><a href="pages/informasi/pengumuman.html">Pengumuman</a></li>
+        <li><a href="pages/informasi/berita.html">Berita</a></li>
+        <li><a href="pages/informasi/prestasi.html">Prestasi</a></li>
+        <li><a href="pages/informasi/karier.html">Karier</a></li>
+      </ul>
+    </li>
+    <li class="dropdown">
+      <a href="#" class="dropbtn">Alumni</a>
+      <ul class="dropdown-content">
+        <li><a href="pages/alumni/ikatan.html">Ikatan</a></li>
+        <li><a href="pages/alumni/inspirasi.html">Inspirasi</a></li>
+      </ul>
+    </li>
+    <li><a href="pages/kontak/kontak.html">Kontak</a></li>
+  </ul>
+  <div class="navbar__actions">
+    <div class="language-switch" aria-label="Pilih bahasa">
+      <span class="language-option is-current" aria-current="page">ID</span>
+      <a class="language-option" href="en/index.html">EN</a>
+    </div>
+    <a class="navbar__cta" href="pages/spmb/spmb.html">SPMB</a>
+  </div>
+</nav>
+</body>
+<script src="komponen/navbar/navbar.js"></script>
+</html>
